@@ -11,8 +11,8 @@
   "dependencies": {
     "chai": "^3.5.0",
     "co-mocha": "^1.1.2",
-    "csvtojson": "^1.0.0",
-    "got": "^6.3.0",
+    "csvtojson": "^2.0.14",
+    "got": "^15.0.5",
     "mocha": "^2.5.3",
     "testdouble": "^1.6.0"
   }
